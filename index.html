@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Protocolos Web - HTTP e HTTPS</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f9;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #cbd5e1;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: white;
+      padding: 30px;
+      margin-bottom: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #0f172a;
+      margin-bottom: 20px;
+      border-left: 5px solid #2563eb;
+      padding-left: 12px;
+    }
+
+    h3 {
+      margin-top: 20px;
+      margin-bottom: 10px;
+      color: #1e293b;
+    }
+
+    p {
+      margin-bottom: 15px;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-top: 10px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    table th,
+    table td {
+      border: 1px solid #d1d5db;
+      padding: 14px;
+      text-align: left;
+    }
+
+    table th {
+      background-color: #e2e8f0;
+    }
+
+    footer {
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    .destaque {
+      background: #eff6ff;
+      border-left: 5px solid #2563eb;
+      padding: 15px;
+      margin-top: 20px;
+      border-radius: 6px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      section {
+        padding: 20px;
+      }
+
+      table {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Protocolos Web</h1>
+    <p>Entendendo HTTP, HTTPS e a evolução da comunicação na internet</p>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>O que é HTTP?</h2>
+
+      <p>
+        O HTTP (Hypertext Transfer Protocol) é o protocolo responsável pela comunicação
+        entre navegadores e servidores web. Ele permite o envio e recebimento de páginas,
+        imagens, vídeos e outros conteúdos presentes na internet.
+      </p>
+
+      <p>
+        Apesar de sua importância histórica, o HTTP tradicional não possui mecanismos
+        de criptografia, tornando os dados transmitidos vulneráveis a interceptações.
+      </p>
+    </section>
+
+    <section>
+      <h2>HTTPS: Comunicação Segura</h2>
+
+      <p>
+        O HTTPS (Hypertext Transfer Protocol Secure) é a versão segura do HTTP.
+        Ele utiliza os protocolos SSL/TLS para criptografar os dados transmitidos
+        entre o usuário e o servidor.
+      </p>
+
+      <div class="destaque">
+        O HTTPS protege informações sensíveis como senhas, cartões de crédito e dados pessoais.
+      </div>
+
+      <h3>Principais benefícios do HTTPS</h3>
+
+      <ul>
+        <li>Criptografia dos dados transmitidos</li>
+        <li>Maior segurança contra invasões</li>
+        <li>Autenticação da identidade do site</li>
+        <li>Melhor posicionamento em mecanismos de busca</li>
+        <li>Maior confiança para os usuários</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Evolução do HTTP</h2>
+
+      <h3>HTTP/1.1</h3>
+
+      <p>
+        Introduzido em 1997, o HTTP/1.1 utilizava conexões separadas para cada solicitação.
+        Em páginas com muitos arquivos, isso causava lentidão e sobrecarga.
+      </p>
+
+      <h3>HTTP/2</h3>
+
+      <p>
+        Lançado em 2015, trouxe melhorias importantes de desempenho, como multiplexação,
+        permitindo múltiplas requisições simultâneas em uma única conexão.
+      </p>
+
+      <h3>HTTP/3</h3>
+
+      <p>
+        A versão mais recente utiliza o protocolo QUIC, baseado em UDP, reduzindo atrasos,
+        melhorando a estabilidade e acelerando o carregamento de páginas.
+      </p>
+
+      <table>
+        <tr>
+          <th>Versão</th>
+          <th>Características</th>
+        </tr>
+
+        <tr>
+          <td>HTTP/1.1</td>
+          <td>Uma conexão para cada requisição</td>
+        </tr>
+
+        <tr>
+          <td>HTTP/2</td>
+          <td>Multiplexação e melhor desempenho</td>
+        </tr>
+
+        <tr>
+          <td>HTTP/3</td>
+          <td>Uso do QUIC, menor latência e maior velocidade</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Importância para Sites e Empresas</h2>
+
+      <p>
+        Protocolos modernos impactam diretamente a experiência do usuário e o desempenho
+        dos sites na internet.
+      </p>
+
+      <ul>
+        <li>Sites seguros aumentam a confiança dos visitantes</li>
+        <li>Páginas rápidas melhoram a retenção de usuários</li>
+        <li>O Google favorece sites HTTPS nos resultados de pesquisa</li>
+        <li>Maior segurança reduz riscos de vazamento de dados</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Cuidados na Migração para HTTPS</h2>
+
+      <p>
+        A transição de HTTP para HTTPS deve ser realizada com planejamento para evitar
+        problemas de acesso e segurança.
+      </p>
+
+      <ul>
+        <li>Atualizar links internos do site</li>
+        <li>Configurar corretamente certificados SSL/TLS</li>
+        <li>Redirecionar páginas HTTP para HTTPS</li>
+        <li>Testar compatibilidade com navegadores e serviços externos</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Alunos: Ana Giullia, Geovanna, Giulliana, José Henrique e João    Turma:2214</p>
+  </footer>
+
+</body>
+</html>
